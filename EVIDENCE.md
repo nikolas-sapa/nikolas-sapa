@@ -1,6 +1,6 @@
 # Nikolas Sapalidis: full text and sources
 
-Profile snapshot: November 3, 2026, updated November 22, 2026. Counts are dated snapshots, not live counters.
+Profile snapshot: November 3, 2026, updated November 22, 2026 and December 26, 2026. Counts are dated snapshots, not live counters.
 
 ## About
 
@@ -21,7 +21,7 @@ A shadcn-compatible registry with a CLI and MCP server. Components are installed
 - [Source and documentation](https://github.com/nikolas-sapa/ns-ui)
 - [Live component registry](https://design.helpmarq.com)
 
-The live registry contained 542 components when checked on November 3, 2026. This is a component count, not an install or user count.
+The live registry contained 542 components when checked on November 3, 2026. Re-checked December 26, 2026: `registry.json` on `nikolas-sapa/ns-ui` main still has 542 items, 542 unique names, all `registry:ui`. This is a component count, not an install or user count.
 
 ### Grip
 
@@ -130,15 +130,40 @@ Branch AI's published npm version was 1.1.0 and Skillswitch's was 0.2.0 at this 
 - [Branch AI package](https://www.npmjs.com/package/branch-ai)
 - [Skillswitch package](https://www.npmjs.com/package/skillswitch)
 
+## dumb-memory
+
+Sealed LongMemEval-S shootout of retrieval arms at a matched 4,000-token budget. Counted December 26, 2026 from the committed final JSONL on `nikolas-sapa/dumb-memory` main: a verdict of `C` is correct.
+
+| arm | n | correct | accuracy |
+|---|---|---|---|
+| BM25 (`fts5`) | 200 | 105 | 52.5% |
+| grep | 200 | 85 | 42.5% |
+| full context | 50 | 16 | 32.0% |
+| embeddings (`vec`) | 100 | 26 | 26.0% |
+
+- [Paper](https://nikolas-sapa.github.io/dumb-memory/)
+- [Repo](https://github.com/nikolas-sapa/dumb-memory)
+- Result files: `results/final_fts5.jsonl`, `results/final_grep.jsonl`, `results/final_fullctx.jsonl`, `results/final_vec.jsonl`
+
+The GitHub README and `results/SUMMARY.md` on that repo still show the retracted v1 table. The profile numbers follow the committed v2 verdicts and the paper, not that stale table.
+
+## Endoxa and is-ethical
+
+[Endoxa](https://github.com/nikolas-sapa/endoxa-bench) is a public research and roadmap repo for a live ethics benchmark scored against human votes on [is-ethical](https://github.com/ionpetro/is-ethical). The Endoxa README, checked December 26, 2026, says the harness code is not built yet.
+
+Merged is-ethical PRs by this author, checked the same day: [#3](https://github.com/ionpetro/is-ethical/pull/3) and [#5](https://github.com/ionpetro/is-ethical/pull/5).
+
 ## Merged fixes upstream
 
-44 merged pull requests across 19 external repositories, excluding two directory-listing PRs. Including those listings: 46 merged PRs across 21 external repositories. Snapshot: November 17, 2026 (previously 35 across 14 on November 3). Own repositories are excluded from both upstream totals.
+68 merged pull requests across 30 external repositories, excluding two directory-listing PRs. Including those listings: 70 merged PRs across 32 external repositories. Snapshot: December 26, 2026. Own repositories are excluded. Query: GitHub search `is:pr author:nikolas-sapa is:merged -user:nikolas-sapa`, which returned 70. Excluded listings: `birobirobiro/awesome-shadcn-ui#599`, `Haustorium12/gold-402#362`.
 
-Re-checked November 22, 2026: unchanged at 44 across 19, or 46 across 21 including the two listings. Query: `gh search prs --author nikolas-sapa --merged`, excluding `nikolas-sapa/` repositories. [Search results](https://github.com/search?q=is%3Apr+author%3Anikolas-sapa+is%3Amerged+-user%3Anikolas-sapa&type=pullrequests).
+Earlier snapshots: 35 across 14 on November 3; 44 across 19, or 46 across 21 including the two listings, on November 17 and November 22.
 
 - [Full merged external PR history](https://github.com/search?q=is%3Apr+author%3Anikolas-sapa+is%3Amerged+-user%3Anikolas-sapa&type=pullrequests)
 
-The profile groups all 19 repositories below. Each repository strip opens its merged contributions by this author, rather than only one highlighted PR. Highlight links here open individual pull requests.
+December 26 recount by repository: CapyMOA 12; lineup 8; skepsis 8; WebdriverIO 7; neatroots 3; is-ethical 2; Omi 2; Cap 2; Presidio 2; river 2; and 1 each in statsmodels, SciPy, fuc, allcity-clothing, svelte-eslint-parser, cert-manager, git-extras, ttt, kombu, zk, backport-action, pricetag, openclaw, Orca, sktime, Astro, ESLint Stylistic, UnoCSS, Traefik, Mastra.
+
+The grouped lists below are the November 22 snapshot. Each repository strip opens its merged contributions by this author, rather than only one highlighted PR. Highlight links here open individual pull requests.
 
 ### Testing and machine learning
 
@@ -239,7 +264,7 @@ Fields: `contributionCalendar.totalContributions`, `totalPullRequestContribution
 
 [GitHub contributions collection documentation](https://docs.github.com/en/graphql/reference/objects#contributionscollection)
 
-433 PR contributions is not an upstream merge count. The separate external merged-PR total is 35/14, or 37/16 including the two directory listings (November 3; 44/19 and 46/21 as of November 22).
+433 PR contributions is not an upstream merge count. The separate external merged-PR total is 35/14, or 37/16 including the two directory listings (November 3; 44/19 and 46/21 as of November 22; 68/30 and 70/32 as of December 26).
 
 ### npm: November 3, 2025 through November 3, 2026
 
