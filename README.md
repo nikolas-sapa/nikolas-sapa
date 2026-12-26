@@ -39,6 +39,4 @@ Counted 26 Dec 2026. Directory listings excluded: `awesome-shadcn-ui`, `gold-402
 
 Reported a **high-severity auth bug in Convex Auth** — patched in 0.0.95 · [GHSA-c3rg-jwq9-3233](https://github.com/get-convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233)
 
-**Track record** — 8 client sites shipped Feb–Jun 2026 · fastest no-brief → live: **4 days** · iOS app in the App Store (PadelUp) · **2.8k npm downloads** across 3 tools
-
 [nikolassapalidis.tech](https://nikolassapalidis.tech) · [X](https://x.com/NikolasSapa) · every claim above → dated sources in [EVIDENCE.md](EVIDENCE.md)
